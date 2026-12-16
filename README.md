@@ -15,6 +15,7 @@
 | F | Полный экран |
 | G | Постобработка |
 
-Для запуска без интернета сохраните и откройте файл index.html.
+Если загрузка идёт медленно, откройте [облегчённую версию](https://byrilo.ru/pereliv/?lite=1). Для запуска без интернета скачайте [автономную сборку](https://github.com/byrilo/pereliv/raw/aa47eb8587793053ce8a3a9bce600834f29e1647/index.html) и откройте её в браузере.
 
 Сцена создана на [Three.js](THREE-LICENSE.txt). Фототекстуры Poly Haven (CC0) — [штукатурка](https://polyhaven.com/a/worn_plaster_wall), [бетон](https://polyhaven.com/a/concrete_wall_003), [плитка](https://polyhaven.com/a/worn_tile_floor).
+
